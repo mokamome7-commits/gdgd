@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Archivo', 'Noto Sans JP', sans-serif;
+  --font-body: 'Noto Sans JP', 'Archivo', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --bg-asphalt: #16191c;
+  --surface-panel: rgba(18, 22, 25, 0.92);
+  --surface-edge: rgba(235, 227, 210, 0.16);
+  --accent-amber: #e89a2c;
+  --accent-crimson: #d94136;
+  --accent-olive: #6f8564;
+  --ink-primary: #f2efe9;
+  --ink-muted: #a6a29a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-asphalt);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  overscroll-behavior: none;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(14, 16, 18, 0.85);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+.hud-text-shadow-sm {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

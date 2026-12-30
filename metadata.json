@@ -1,0 +1,6 @@
+{
+  "name": "DEAD AIR - 戦闘機ゾンビ脱出",
+  "description": "迫りくるゾンビの大群から戦闘機で逃げ切るハイスピード縦スクロール脱出シューティングゲーム。iPhone/Androidホーム画面追加対応（PWA）。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
